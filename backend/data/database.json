@@ -1,0 +1,204 @@
+{
+  "users": {},
+  "apis": [],
+  "marketplace": [],
+  "apiKeys": {},
+  "customApis": [
+    {
+      "id": "endpoint_9f20a9c22ceb0ee547c790b6",
+      "ownerId": "c9ZRR1UtHPTmxXQ546u2dRU92BB3",
+      "name": "WeatherAndAirQualityAPI",
+      "fixedContext": "Provide detailed current weather and air quality information for a specified city, including temperature and conditions.",
+      "variablePrompt": "City name",
+      "price": 0,
+      "isPublic": false,
+      "createdAt": "2026-07-05T22:47:19.080Z"
+    },
+    {
+      "id": "endpoint_6ce5144a232b4e1abbf7503e",
+      "ownerId": "c9ZRR1UtHPTmxXQ546u2dRU92BB3",
+      "name": "CurrencyConverterAPI",
+      "fixedContext": "Convert any amount from one currency code to another, using current exchange rates and returning the result in JSON format.",
+      "variablePrompt": "amount, from_currency_code, to_currency_code",
+      "price": 150,
+      "isPublic": false,
+      "createdAt": "2026-07-05T22:53:40.177Z",
+      "purchasedFrom": "M7e4bzuGyeNEL4yitTDhUniayo72",
+      "purchasedAt": "2026-07-05T23:00:57.016Z"
+    },
+    {
+      "id": "endpoint_d4068ab4e53977d9f4f8708f",
+      "ownerId": "M7e4bzuGyeNEL4yitTDhUniayo72",
+      "name": "CityWeatherAPI",
+      "fixedContext": "Retrieve and return current weather and air quality data for specified cities in a consistent JSON structure.",
+      "variablePrompt": "City name for weather and air quality data",
+      "price": 10,
+      "isPublic": false,
+      "createdAt": "2026-07-05T23:16:12.689Z",
+      "purchasedFrom": "c9ZRR1UtHPTmxXQ546u2dRU92BB3",
+      "purchasedAt": "2026-07-05T23:17:22.657Z"
+    },
+    {
+      "id": "endpoint_4aa9638497f2350c03d083f6",
+      "ownerId": "c9ZRR1UtHPTmxXQ546u2dRU92BB3",
+      "name": "RealTimeFootballScores",
+      "fixedContext": "Generate real-time score updates from official league APIs, ensuring data is authentic and includes the most recent match time.",
+      "variablePrompt": "Team ID for which to fetch live scores",
+      "price": 0,
+      "isPublic": false,
+      "createdAt": "2026-07-05T23:24:58.931Z"
+    }
+  ],
+  "wallets": {
+    "c9ZRR1UtHPTmxXQ546u2dRU92BB3": {
+      "tokens": 320,
+      "usedGenerations": 12
+    },
+    "M7e4bzuGyeNEL4yitTDhUniayo72": {
+      "tokens": 1135,
+      "usedGenerations": 1
+    }
+  },
+  "notifications": {
+    "c9ZRR1UtHPTmxXQ546u2dRU92BB3": [
+      {
+        "id": "notif_1783293898939",
+        "type": "deploy",
+        "apiName": "RealTimeFootballScores",
+        "message": "Your API \"RealTimeFootballScores\" has been added to your wallet",
+        "timestamp": 1783293898939,
+        "read": true
+      },
+      {
+        "id": "notif_1783293819831",
+        "type": "deploy",
+        "apiName": "RealTimeFootballScores",
+        "message": "Your API \"RealTimeFootballScores\" has been added to your wallet",
+        "timestamp": 1783293819831,
+        "read": true
+      },
+      {
+        "id": "notif_1783293648743",
+        "type": "deploy",
+        "apiName": "RealTimeFootballScoresAPI",
+        "message": "Your API \"RealTimeFootballScoresAPI\" has been added to your wallet",
+        "timestamp": 1783293648743,
+        "read": true
+      },
+      {
+        "id": "notif_1783293442672",
+        "type": "sold",
+        "apiName": "CityWeatherAPI",
+        "message": "Your API \"CityWeatherAPI\" has been sold",
+        "timestamp": 1783293442672,
+        "read": true
+      },
+      {
+        "id": "notif_1783293372696",
+        "type": "deploy",
+        "apiName": "CityWeatherAPI",
+        "message": "Your API \"CityWeatherAPI\" has been added to your wallet",
+        "timestamp": 1783293372696,
+        "read": true
+      },
+      {
+        "id": "notif_1783292457025",
+        "type": "bought",
+        "apiName": "CurrencyConverterAPI",
+        "message": "You bought an API named \"CurrencyConverterAPI\"",
+        "timestamp": 1783292457025,
+        "read": true
+      },
+      {
+        "id": "notif_1783291639086",
+        "type": "deploy",
+        "apiName": "WeatherAndAirQualityAPI",
+        "message": "Your API \"WeatherAndAirQualityAPI\" has been added to your wallet",
+        "timestamp": 1783291639086,
+        "read": true
+      },
+      {
+        "id": "notif_1783291178350",
+        "type": "deploy",
+        "apiName": "CurrentWeatherAPI",
+        "message": "Your API \"CurrentWeatherAPI\" has been added to your wallet",
+        "timestamp": 1783291178350,
+        "read": true
+      },
+      {
+        "id": "notif_1783290674089",
+        "type": "deploy",
+        "apiName": "WeatherAPI",
+        "message": "Your API \"WeatherAPI\" has been added to your wallet",
+        "timestamp": 1783290674089,
+        "read": true
+      },
+      {
+        "id": "notif_1783290648575",
+        "type": "deploy",
+        "apiName": "Weather API",
+        "message": "Your API \"Weather API\" has been added to your wallet",
+        "timestamp": 1783290648575,
+        "read": true
+      },
+      {
+        "id": "notif_1783289423630",
+        "type": "deploy",
+        "apiName": "WeatherAPI",
+        "message": "Your API \"WeatherAPI\" has been added to your wallet",
+        "timestamp": 1783289423630,
+        "read": true
+      },
+      {
+        "id": "notif_1783289367296",
+        "type": "deploy",
+        "apiName": "Weather API",
+        "message": "Your API \"Weather API\" has been added to your wallet",
+        "timestamp": 1783289367296,
+        "read": true
+      },
+      {
+        "id": "notif_1783289140456",
+        "type": "deploy",
+        "apiName": "Current Weather API",
+        "message": "Your API \"Current Weather API\" has been added to your wallet",
+        "timestamp": 1783289140456,
+        "read": true
+      },
+      {
+        "id": "notif_1783286694979",
+        "type": "deploy",
+        "apiName": "RealTimeWeatherAPI",
+        "message": "Your API \"RealTimeWeatherAPI\" has been added to your wallet",
+        "timestamp": 1783286694979,
+        "read": true
+      }
+    ],
+    "M7e4bzuGyeNEL4yitTDhUniayo72": [
+      {
+        "id": "notif_1783293442665",
+        "type": "bought",
+        "apiName": "CityWeatherAPI",
+        "message": "You bought an API named \"CityWeatherAPI\"",
+        "timestamp": 1783293442665,
+        "read": false
+      },
+      {
+        "id": "notif_1783292457032",
+        "type": "sold",
+        "apiName": "CurrencyConverterAPI",
+        "message": "Your API \"CurrencyConverterAPI\" has been sold",
+        "timestamp": 1783292457032,
+        "read": true
+      },
+      {
+        "id": "notif_1783292020185",
+        "type": "deploy",
+        "apiName": "CurrencyConverterAPI",
+        "message": "Your API \"CurrencyConverterAPI\" has been added to your wallet",
+        "timestamp": 1783292020185,
+        "read": false
+      }
+    ]
+  }
+}
